@@ -49,7 +49,7 @@ jobs:
     name: ${{ matrix.name }}
     steps:
       - name: Checkout code
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Install system dependencies
         run: sudo apt-get update && sudo apt-get install -y ${{ matrix.system_packages }}
@@ -105,7 +105,7 @@ jobs:
       DATABASE_URL: postgresql://postgres:password@localhost:5432/stardance_test
       EMBEDDINGS_DATABASE_URL: postgresql://postgres:password@localhost:5433/stardance_test_embed
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Install system dependencies
         run: sudo apt-get update && sudo apt-get install -y libblas-dev liblapack-dev
